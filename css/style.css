@@ -36,10 +36,11 @@ body {
     background: var(--cor-fundo-campos);
     margin: 0;
     text-align: center;
+    border-radius: 5px;
 }
 
 .menu {
-    padding: 40px;
+    padding: 20px;
 }
 
 .menu a {
@@ -53,14 +54,18 @@ body {
     color: var(--cor-roxo-claro);
 }
 
-.aba-inferior {
-    padding: 30px;
+.aba-lateral-inferior {
+    padding: 20px;
     padding-bottom: 40px;
 }
 
-.aba-inferior p {
+.aba-lateral-inferior p {
     padding-top: 20px;
     text-align: justify;
+}
+
+.aba-superior {
+    display: flex;
 }
 
 
