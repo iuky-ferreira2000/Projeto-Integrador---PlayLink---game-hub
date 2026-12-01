@@ -1,71 +1,75 @@
-/* ESTILOS GERAIS */
-
-:root {
-    --cor-fundo: #101827;
-    --cor-fundo-campos: #18273A;
-    --cor-texto: #F3F4F6;
-    --cor-texto-sec: #B9c4D5;
-    --cor-texto-discreto: #91A1BB;
-    --cor-roxo-principal: #7546E8;
-    --cor-roxo-claro: #B99AFF;
-    --cor-complementar: #22c55E;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
     
-}
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+    body {
+      font-family: arial, sans-serif;
+      background: #f6f6f6;
+      color: #072246;
+    }
 
-body {
-    font-family: Arial, sans-serif;
-    background: var(--cor-fundo);
-    color: var(--cor-texto);
-}
-
-/* seção principal */
-
-#secao-principal {
+    header{
+    position: sticky;
+    background: linear-gradient(135deg, #050A14, #050A20 );
+    color: #f6f6f6;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
 }
 
-/* navegação */
+    nav a {
+      text-decoration: none;
+      color: #f6f6f6;
+      padding: 5px 10px;
+    }
 
-#aba-de-navegação {
-    background: var(--cor-fundo-campos);
-    margin: 0;
-    text-align: center;
-    border-radius: 5px;
+    nav a:hover {
+      color: #00A8FF;
+    }
+
+    span {
+     color: #00A8FF;
+    }
+
+    .banner-dinamico {
+     background: #7546E8;
+     color: #f6f6f6;
+     padding: 4px;
+    }
+
+    .banner-dinamico p {
+      white-space: nowrap;
+       animation: dinamico 15s linear infinite;
+    }
+
+    @keyframes dinamico {
+      from {
+        transform: translateX(100%);
+      }
+      
+      to {
+        transform: translateX(-100%);
+      }
 }
 
-.menu {
-    padding: 20px;
-}
 
-.menu a {
-    display: block;
-    padding: 20px;
-    color: var(--cor-texto);
-    text-decoration: none;
-}
 
-.menu a:hover {
-    color: var(--cor-roxo-claro);
-}
 
-.aba-lateral-inferior {
-    padding: 20px;
-    padding-bottom: 40px;
-}
 
-.aba-lateral-inferior p {
-    padding-top: 20px;
-    text-align: justify;
-}
 
-.aba-superior {
-    display: flex;
-}
+
+
+
+
+
+
+
+
+
+
 
 
