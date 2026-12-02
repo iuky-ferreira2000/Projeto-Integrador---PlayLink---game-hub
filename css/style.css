@@ -43,7 +43,7 @@
 
     .banner-dinamico p {
       white-space: nowrap;
-       animation: dinamico 15s linear infinite;
+       animation: dinamico 20s linear infinite;
     }
 
     @keyframes dinamico {
