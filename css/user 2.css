@@ -53,28 +53,44 @@ body {
 /* INFORMAÇÕES */
 
 .profile-info {
-    padding: 0 25px 30px;
+    padding: 0 30px 25px 30px;
 }
 
 /* FOTO */
 
-.avatar-area {
-    position: relative;
-
-    width: 120px;
-    height: 120px;
-
-    margin-top: -65px;
+.topo-usuario {
+    display: flex;
+    align-items: center;
+    gap: 16px;
     margin-bottom: 12px;
 }
 
+.avatar-area {
+    position: relative;
+    flex-shrink: 0;
+    width: 120px;
+    height: 120px;
+    left: 20px;
+    margin-top: -155px;
+    margin-bottom: 0;
+}
+
+.identidade h2 {
+    margin-top: -95px;
+    margin-bottom: 4px;
+
+    font-size: 23px;
+}
+
+.identidade .status {
+    margin-top: 0;
+}
 .avatar-area img {
     width: 120px;
     height: 120px;
-
+    bottom: 5px;
     border-radius: 50%;
     border: 5px solid white;
-
     object-fit: cover;
     display: block;
 }
@@ -82,8 +98,8 @@ body {
 .online {
     position: absolute;
 
-    bottom: 5px;
-    right: 3px;
+    bottom: 8px;
+    left: -22px;
 
     width: 19px;
     height: 19px;
@@ -152,6 +168,13 @@ body {
     font-weight: bold;
 
     cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s, border-color 0.25s ease;
+}
+
+.editar:hover {
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+    color: #ffffff;
 }
 
 /* JOGOS */
