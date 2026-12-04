@@ -23,7 +23,7 @@ body {
 
 .profile-card {
     background: white;
-    border-radius: 16px;
+    border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 5px 20px rgba(0,0,0,0.08);
 }
@@ -50,6 +50,11 @@ body {
     font-size: 25px;
 }
 
+.retorno {
+    color: #f6f6f6;
+    font-size: 20px;
+}
+
 /* INFORMAÇÕES */
 
 .profile-info {
@@ -61,7 +66,7 @@ body {
 .topo-usuario {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 24px;
     margin-bottom: 12px;
 }
 
@@ -70,16 +75,25 @@ body {
     flex-shrink: 0;
     width: 120px;
     height: 120px;
-    left: 20px;
+    left: 22px;
     margin-top: -155px;
     margin-bottom: 0;
 }
 
+.identidade {
+    display: flex;
+    flex-direction: column;
+    margin-top: -35px;
+    padding-left: 8px;
+}
+
 .identidade h2 {
-    margin-top: -95px;
+    margin-top: -85px;
     margin-bottom: 4px;
+    left: -22px;
 
     font-size: 23px;
+    color: #F6F6F6;
 }
 
 .identidade .status {
@@ -90,24 +104,9 @@ body {
     height: 120px;
     bottom: 5px;
     border-radius: 50%;
-    border: 5px solid white;
+    border: 3px solid #91a1b8;
     object-fit: cover;
     display: block;
-}
-
-.online {
-    position: absolute;
-
-    bottom: 8px;
-    left: -22px;
-
-    width: 19px;
-    height: 19px;
-
-    background: #22c55e;
-
-    border: 3px solid white;
-    border-radius: 50%;
 }
 
 /* NOME E STATUS */
