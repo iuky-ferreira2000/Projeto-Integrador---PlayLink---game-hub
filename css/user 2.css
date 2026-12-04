@@ -12,8 +12,23 @@ body {
 }
 
 .container {
-    max-width: 600px;
-    margin: auto;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.grade {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        padding: 12px;
+    }
 }
 
 .titulo {
@@ -186,6 +201,7 @@ body {
     display: flex;
     justify-content: space-between;
     gap: 10px;
+    flex-wrap: wrap;
 }
 
 .jogo {
