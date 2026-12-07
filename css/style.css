@@ -11,6 +11,8 @@
       color: #072246;
     }
 
+    /* Menu */
+
     header{
     position: sticky;
     top: 0;
@@ -21,6 +23,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 10px 20px;
+    box-shadow: 0 1px 8px #7546E8;
 }
 
 header img {
@@ -38,15 +41,17 @@ header img:hover{
     }
 
     nav a:hover {
-      color: #00A8FF;
+      color: #908be7;
     }
 
     span {
-     color: #00A8FF;
+     color: #5d55ec;
     }
 
+/* BANNER DINAMICO */
+
     .banner-dinamico {
-     background: #7546E8;
+     background: #5d55ec;
      color: #f6f6f6;
      padding: 4px;
     }
@@ -66,20 +71,20 @@ header img:hover{
       }
 }
 
+/* BANNER DESTAQUE */
+
 .banner-destaque {
   position: relative;
   background: #050A20;
   color: #f6f6f6;
-  padding: 40px;
+  padding: 50px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   justify-content: center;
   align-items: center;
-  gap: 50px;
+  gap: 60px;
   flex-wrap: wrap;
 }
-
-
 
 .banner-destaque h4 {
   padding-bottom: 30px;
@@ -94,7 +99,7 @@ header img:hover{
 }
 
 .banner-destaque button {
-  background: #7546E8;
+  background: #5d55ec;
   color: #f6f6f6;
   padding: 10px;
   border: none;
@@ -125,37 +130,30 @@ header img:hover{
   }
 }
 
+/* JOGOS EM ALTA */
+
+.Em-alta {
+  padding: 30px;
+  border: 1px solid;
+}
+
+.titulo-em-alta {
+  display: flex;
+  justify-content: center;
+}
+
+
+/* FEED */
+
 .titulo-feed {
   text-align: center;
   padding: 20px;
 }
 
-.area-principal {
-  display: grid;
-  grid-template-columns: 1fr 2fr;
-  grid-auto-rows: 250px 250px;
-}
-
-.jogos {
-  grid-row: span 2;
-  display: block;
-  justify-content: center;
-  align-items: center;
-  background-color: #072246;
-  color: #f6f6f6;
-  margin: 50px 0px;
-  padding: 20px;
-  width: 180px;
-  min-height: 400px;
-  margin-top: 100px;
-  border-radius: 8px;
-}
-
-
 
 .recrutamento {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 15px;
   max-width: 1200px;
   margin: auto;
@@ -193,8 +191,8 @@ header img:hover{
 }
 
 .card button {
-  background-color: #00A8FF;
-  color: #050A14;
+  background-color: #5d55ec;
+  color: #f6f6f6;
   width: 150px;
   padding: 10px;
   align-self: center;
