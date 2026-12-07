@@ -31,9 +31,32 @@ body {
     }
 }
 
-.titulo {
+.topo-pagina {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     margin-bottom: 25px;
+}
+
+.titulo {
+    margin-bottom: 0px;
     font-size: 25px;
+}
+
+.inicio a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #1e293b;
+    font-size: 22px;
+    text-decoration: none;
+    margin-right: 12px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.inicio a:hover {
+    color: #5b21b6;
+    transform: scale(1.1);
 }
 
 .profile-card {
@@ -66,8 +89,17 @@ body {
 }
 
 .retorno {
+    display: inline-flex;
+    align-items: center;
     color: #f6f6f6;
     font-size: 20px;
+    text-align: none;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.retorno :hover {
+    color: #1e293b;
+    transform: scale(1.1);    
 }
 
 /* INFORMAÇÕES */
@@ -228,6 +260,13 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 8px;
+    text-decoration: none;
+    transition: transform 0.35s ease;
+    cursor: pointer;;
+}
+
+.jogo :hover {
+    transform: scale(1.1);    
 }
 
 .jogo img {
