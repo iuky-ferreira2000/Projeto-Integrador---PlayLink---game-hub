@@ -38,6 +38,7 @@ header img:hover{
       text-decoration: none;
       color: #f6f6f6;
       padding: 5px 10px;
+      font-size: 14px;
     }
 
     nav a:hover {
@@ -83,14 +84,16 @@ header img:hover{
   justify-content: center;
   align-items: center;
   gap: 60px;
-  flex-wrap: wrap;
 }
 
 .banner-destaque h4 {
+  color: #5d55ec;
   padding-bottom: 30px;
+  font-size: 12px;
 }
 
 .banner-destaque h1 {
+  font-size: 28px;
   padding-bottom: 5px;
 }
 
@@ -133,20 +136,86 @@ header img:hover{
 /* JOGOS EM ALTA */
 
 .Em-alta {
-  padding: 30px;
-  border: 1px solid;
+  padding: 20px;
 }
 
 .titulo-em-alta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  padding: 10px 30px;
+  text-align: left;
+}
+.titulo-em-alta h3 {
+  padding-left: 5px;
+  font-size: 18px;
+  border-left: 7px solid #5d55ec;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+.titulo-em-alta a {
+  font-weight: bold;
+  text-decoration: none;
+  color: #5d55ec;
+  text-align: right;
+  transition: all 0.3s ease;
+}
+
+.titulo-em-alta a:hover {
+  transform: scale(1.03);
+}
+
+.jogos {
+  background-color: #5d55ec;
+  color: #f6f6f6;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.nome-jogos {
+  background-color: #ffffff;
+  color: #072246;
+  padding: 20px;
+  border-radius: 8px;
+  width: 200px;
+  min-height: 80px;
   display: flex;
   justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-weight: bold;
+  transition: all 0.5s ease;
+  box-shadow: 0 1px 8px #0b0a1b;
 }
+
+.nome-jogos:hover {
+  cursor: pointer;
+  transform: scale(1.05);
+}
+
+.nome-jogos img {
+  width: 50px;
+  height: auto;
+}
+
+.nome-jogos .cod {
+  width: 32px;
+}
+
+
+
 
 
 /* FEED */
 
 .titulo-feed {
   text-align: center;
+  font-size: 26px;
   padding: 20px;
 }
 
@@ -169,7 +238,7 @@ header img:hover{
     flex-direction: column;
     justify-content: center;
     gap: 10px;
-    box-shadow: 0 1px 8px #072246;
+    box-shadow: 0 1px 8px #332f81;
     transition: all 0.3s ease;
 }
 
@@ -177,17 +246,28 @@ header img:hover{
   transform: translateY(-6px);
 }
 
+.card h2 {
+  padding-top: 20px;
+  text-align: center;
+  font-size: 22px;
+  color: #5d55ec;
+}
+
 .card h4 {
-  padding: 10px;
+  padding: 10px 0px;
 }
 
 .card p {
+  color: #c9c8c8;
   padding-bottom: 10px;
+  font-size: 14px;
 }
 
 .card img {
+  border-radius: 10px;
   align-self: center;
-  width: 200px;
+  width: 220px;
+  box-shadow: 0 1px 8px #332f81;
 }
 
 .card button {
