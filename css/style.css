@@ -1,29 +1,29 @@
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
     
 
-    body {
-      font-family: arial, sans-serif;
-      background: #f6f6f6;
-      color: #072246;
-    }
+body {
+  font-family: arial, sans-serif;
+  background: #f6f6f6;
+  color: #072246;
+}
 
-    /* Menu */
+/* Menu */
 
-    header{
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: linear-gradient(135deg, #050A14, #050A20 );
-    color: #f6f6f6;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 20px;
-    box-shadow: 0 1px 8px #7546E8;
+header{
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(135deg, #050A14, #050A20 );
+  color: #f6f6f6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0 1px 8px #7546E8;
 }
 
 header img {
@@ -34,43 +34,43 @@ header img:hover{
   cursor: pointer;
 }
 
-    nav a {
-      text-decoration: none;
-      color: #f6f6f6;
-      padding: 5px 10px;
-      font-size: 14px;
-      font-weight: bold;
-    }
+nav a {
+  text-decoration: none;
+  color: #f6f6f6;
+  padding: 5px 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
 
-    nav a:hover {
-      color: #908be7;
-    }
+nav a:hover {
+  color: #908be7;
+}
 
-    span {
-     color: #5d55ec;
-    }
+span {
+  color: #5d55ec;
+}
 
 /* BANNER DINAMICO */
 
-    .banner-dinamico {
-     background: #5d55ec;
-     color: #f6f6f6;
-     padding: 4px;
-    }
+.banner-dinamico {
+  background: #5d55ec;
+  color: #f6f6f6;
+  padding: 4px;
+}
 
-    .banner-dinamico p {
-      white-space: nowrap;
-       animation: dinamico 20s linear infinite;
-    }
+.banner-dinamico p {
+  white-space: nowrap;
+  animation: dinamico 20s linear infinite;
+}
 
-    @keyframes dinamico {
-      from {
-        transform: translateX(100%);
-      }
+@keyframes dinamico {
+  from {
+    transform: translateX(100%);
+  }
       
-      to {
-        transform: translateX(-100%);
-      }
+  to {
+    transform: translateX(-100%);
+  }
 }
 
 /* BANNER DESTAQUE */
@@ -238,16 +238,16 @@ header img:hover{
 }
 
 .card {
-    background-color: #050A14;
-    color: #f6f6f6;
-    padding: 30px;
-    border-radius: 10px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 10px;
-    box-shadow: 0 1px 8px #332f81;
-    transition: all 0.3s ease;
+  background-color: #050A14;
+  color: #f6f6f6;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 1px 8px #332f81;
+  transition: all 0.3s ease;
 }
 
 .card:hover {
